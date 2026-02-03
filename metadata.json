@@ -1,0 +1,8 @@
+
+{
+  "name": "Flower - Floral Boutique",
+  "description": "Premium flower shop with AI virtual try-on.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
